@@ -15,12 +15,27 @@ When the same problem keeps coming back to CM Helpline 181, closing each ticket 
 ## How AI is used
 I built this project by prompting AI tools. I used AI as a coding assistant. I chose the idea, reviewed the output, tested it, and deployed it myself.
 
-| Website design (HTML/CSS) | Generated the layout: government-style header, step-by-step sections, hover effects, charts | Asked for a simpler design after the first version felt too complex, and reviewed the result |
-| App logic (JavaScript) | Wrote the sample-data generator, repeat-complaint detection, funnel numbers, charts and the complaint analyser | Tested every button and example |
-| Gemini API route (`api/analyse.js`) | Wrote the serverless function and the prompt that returns JSON | Created the API key, added it in Vercel environment variables, tested it |
-| Debugging | Found a script error (a variable name clashing with a browser name) and fixed it | Reported the problem, applied the fix, redeployed |
-| Documentation | Drafted this README and the project description | Edited it to match what was actually built |
-| Deployment | Gave step-by-step instructions | Pushed to GitHub and deployed on Vercel |
+.Website design (HTML/CSS) 
+ Generated the layout: government-style header, step-by-step sections, hover effects, charts
+ Asked for a simpler design after the first version felt too complex, and reviewed the result
+ 
+.App logic (JavaScript) | Wrote the sample-data generator, repeat-complaint detection, funnel numbers, charts and the complaint analyser
+ Tested every button and example 
+ 
+.Gemini API route (`api/analyse.js`) 
+ Wrote the serverless function and the prompt that returns JSON 
+ Created the API key, added it in Vercel environment variables, tested it 
+ 
+.Debugging 
+ Found a script error (a variable name clashing with a browser name) and fixed it  
+ Reported the problem, applied the fix, redeployed 
+ Documentation 
+ Drafted this README and the project description 
+ Edited it to match what was actually built
+ 
+ .Deployment
+  Gave step-by-step instructions 
+  Pushed to GitHub and deployed on Vercel 
 
 ### Where AI runs inside the app
 Gemini reads each complaint (Hindi or English) and returns the root cause, a bilingual summary and a preventive action. If the API is unavailable, a built-in keyword engine answers instead.
