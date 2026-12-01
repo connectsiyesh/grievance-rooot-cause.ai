@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fix It Once | Grievance Root-Cause Intelligence</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="flag"></div>
+<header><div class="hd w"><div class="brand"><span class="bd">FI</span><div><b>Fix It Once</b><small>Grievance Root-Cause Intelligence · CM Helpline 181 prototype</small></div></div>
+<nav><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#funnel">Numbers</a><a href="#charts">Charts</a><a href="#demo">Try it</a><a href="#judges">For judges</a></nav></div></header>
+
+<section class="hero"><div class="w rv">
+<p class="eyebrow">एक ही शिकायत, बार-बार नहीं</p>
+<h1>Stop the <span class="grad">same complaint</span> from coming <span class="grad2">back</span>.</h1>
+<p class="lead">Thousands of people call CM Helpline 181. When the same problem keeps returning, closing tickets is not enough. Fix It Once finds the <b>real cause</b> and tells officers the <b>one fix</b> that stops it.</p>
+<a class="btn" href="#demo">Try it now</a><a class="btn alt" href="#funnel">See the numbers</a>
+<div class="g4 hs" id="hs"></div></div></section>
+
+<section class="s" id="problem"><div class="w rv">
+<h2><span class="c1">Today</span> vs <span class="c2">Fix It Once</span></h2>
+<p class="sub">Imagine water on the floor. You can mop it every day, or fix the leaking tap.</p>
+<div class="g2">
+<div class="card bad"><h3>Today: mopping the floor</h3>An officer fixes each complaint and closes the ticket. A few weeks later the same complaint returns.<div class="ex"><b>Example:</b> A transformer in Bhopal trips. It is reset and the ticket is closed. Next month, 7 neighbours complain about the same transformer.</div></div>
+<div class="card good"><h3>Fix It Once: fixing the tap</h3>The tool sees the same problem repeating, finds the real cause, and suggests the one fix that stops it.<div class="ex"><b>Example:</b> It spots the pattern: the transformer is overloaded. Suggested fix: increase its capacity. Complaints stop.</div></div>
+</div></div></section>
+
+<section class="s" id="how"><div class="w rv">
+<h2>How it works, <span class="c3">step by step</span></h2>
+<p class="sub">Five simple steps, each with an example.</p>
+<div class="g5">
+<div class="card"><div class="n">1</div><h3>Collect</h3>Complaints arrive in Hindi or English.<div class="ex">“हमारे यहाँ ट्रांसफार्मर बार-बार बंद होता है”</div></div>
+<div class="card"><div class="n">2</div><h3>Protect</h3>Private details are hidden first.<div class="ex">9876543210 becomes [phone hidden]</div></div>
+<div class="card"><div class="n">3</div><h3>Group</h3>Same problem, same area, one group.<div class="ex">8 complaints about one transformer = 1 group</div></div>
+<div class="card"><div class="n">4</div><h3>Find cause</h3>It names the real reason behind the group.<div class="ex">Cause: transformer overloaded</div></div>
+<div class="card"><div class="n">5</div><h3>Suggest fix</h3>The officer gets one clear action.<div class="ex">Fix: increase capacity</div></div>
+</div></div></section>
+
+<section class="s" id="funnel"><div class="w rv">
+<h2>From <span class="c1">140 complaints</span> to <span class="c2">3 fixes</span></h2>
+<p class="sub">What officers see before filtering, and after.</p>
+<div class="card" id="fn"></div>
+<div class="ex big"><b>Example:</b> 8 people complained about one transformer in Bhopal. Officers used to read 8 tickets. Now they see 1 problem and 1 fix.</div>
+</div></section>
+
+<section class="s" id="charts"><div class="w rv">
+<h2>The <span class="c3">charts</span></h2>
+<p class="sub">Sample data: 140 made-up complaints, 5 districts, 8 weeks.</p>
+<div class="g2"><div class="card"><h3>Which problems repeat most</h3><div id="cc"></div></div>
+<div class="card"><h3>Where it is worst</h3><div id="dc"></div></div></div>
+<div class="card" style="margin-top:14px"><h3>Complaints each week</h3><div class="wide" id="tr"></div></div>
+<h3 style="margin:26px 0 10px">Top 3 fixes for officers</h3><div class="g3" id="fx"></div>
+</div></section>
+
+<section class="s" id="demo"><div class="w rv">
+<h2>Try it <span class="c1">yourself</span></h2>
+<p class="sub">Step 1: tap an example or type a complaint. Step 2: get the answer.</p>
+<div class="g2" id="exs"></div>
+<textarea id="inp" placeholder="Type a complaint in Hindi or English..."></textarea>
+<button class="btn" id="go">Find the real cause</button>
+<div id="res"></div>
+</div></section>
+
+<section class="s" id="judges"><div class="w rv">
+<h2>For <span class="c2">judges</span></h2>
+<p class="sub">Four quick answers.</p>
+<div class="g2">
+<div class="card"><h3>What it is</h3>An analytics layer for CM Helpline 181 that groups repeat complaints, finds likely root causes and recommends preventive actions. The goal is fewer repeat complaints, not just faster sorting.</div>
+<div class="card"><h3>How AI is used</h3>Gemini reads Hindi/English complaints and returns the root cause, a bilingual summary and a preventive action. A built-in keyword engine is the backup. AI coding tools built the app through prompts.</div>
+<div class="card"><h3>Why it is different</h3>Most tools classify one ticket at a time. This one works on patterns: repeat location, repeat service, and what should be fixed.</div>
+<div class="card"><h3>Safety and pilot</h3>Private data is hidden, officers decide, and nothing is done automatically against anyone. Pilot idea: 1 department, 3 to 5 districts, 8 to 12 weeks, measured by repeat-complaint rate.</div>
+</div></div></section>
+
+<footer><div class="w">Prototype built for PromptWars × DevLinkHub. Not an official Government of Madhya Pradesh website. All data shown is synthetic. Improvement figures are estimates to be measured in a pilot.</div></footer>
+<script src="app.js"></script></body></html>
